@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--【双语】资源名与另一语言一致；格式占位符的参数类型和顺序也必须一致。-->
+    <string name="history_title">每日停车费用趋势</string>
+    <string name="history_previous">上个月</string>
+    <string name="history_next">下个月</string>
+    <string name="history_personal_label">我的记录 · 每日最后一次费用，非每日总支出</string>
+    <string name="history_loading">正在读取记录…</string>
+    <string name="history_error">无法保存或读取停车记录，请重试。</string>
+    <string name="history_empty">本月没有记录，计算费用后将自动保存。</string>
+    <string name="history_count">共 %1$d 天的记录</string>
+    <string name="history_axes">横轴：当月日期；纵轴：费用（元）</string>
+    <string name="history_back">返回</string>
+    <string name="history_row_format">\n%1$s    费用 %2$.2f 元</string>
+</resources>

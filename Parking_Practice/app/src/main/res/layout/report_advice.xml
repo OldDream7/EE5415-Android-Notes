@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:background="#FFFFFF" android:orientation="vertical" android:padding="16dp">
+    <!--【布局】TextView：根据宽高、方向、约束或权重排列子控件。-->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityHeading="true" android:text="@string/advice_title" android:textColor="#17364A" android:textSize="21sp" android:textStyle="bold" />
+    <!--【布局】ProgressBar，ID 为 advice_progress，Java 通过该 ID 取得控件。-->
+    <ProgressBar android:id="@+id/advice_progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" android:visibility="gone" />
+    <!--【布局】TextView，ID 为 advice_text，Java 通过该 ID 取得控件。-->
+    <TextView android:id="@+id/advice_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" android:lineSpacingExtra="4dp" android:text="@string/advice_idle" android:textColor="#17364A" android:textIsSelectable="true" android:textSize="16sp" />
+    <!--【布局】TextView：根据宽高、方向、约束或权重排列子控件。-->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/advice_note" android:textColor="#405563" android:textSize="13sp" />
+    <!--【布局】Button，ID 为 advice_request，Java 通过该 ID 取得控件。-->
+    <Button android:id="@+id/advice_request" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:minHeight="48dp" android:text="@string/advice_request" />
+</LinearLayout>

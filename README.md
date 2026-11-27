@@ -2,6 +2,11 @@
 
 ## 考前复习入口
 
+**[停车费完整练习](Parking_Practice/README.md)**：沿用 AS5 MVVM，提供逐文件修改对照、代码索引、输入记忆、SQLite、折线图和可选网络解释。
+
+**[XML 职责与修改时机](AS5_Exam_Guide/XML_GUIDE.md)**：24 个 XML 按页面、文字、菜单、主题和配置分组。
+
+
 - **[AS5 MVVM 新指南](AS5_Exam_Guide/START_HERE.md)**：[项目改名与包名](AS5_Exam_Guide/PROJECT_RENAMING.md)、[机房导入实测步骤](AS5_Exam_Guide/SCHOOL_IMPORT.md)、计算、存储、图表与网络的换题路线。旧 AS2 指南继续保留。
 - **[打开换题修改指南](https://github.com/OldDream7/EE5415-Android-Notes/blob/no-comments/Exam_Guide/START_HERE.md)**：从 AS2 出发，按读取、校验、计算、传值、显示查步骤，附小模板与练习。
 - [打开无注释源码](https://github.com/OldDream7/EE5415-Android-Notes/tree/no-comments) · [无注释版代码索引](https://github.com/OldDream7/EE5415-Android-Notes/blob/no-comments/CODE_INDEX.md)

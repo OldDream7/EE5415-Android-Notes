@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--【双语】资源名与另一语言一致；格式占位符的参数类型和顺序也必须一致。-->
+    <string name="app_name">Parking Practice</string>
+    <string name="main_title">Parking Fee Calculator</string>
+    <string name="minutes_hint">Parking duration (whole minutes)</string>
+    <string name="vehicle_label">Vehicle type</string>
+    <string name="small">Small vehicle</string>
+    <string name="large">Large vehicle</string>
+    <string name="calculate">Calculate fee</string>
+    <string name="report_title">Parking Report</string>
+    <string name="fee_value">Fee: %1$.2f units</string>
+    <string name="info_value">Minutes: %1$d    Vehicle: %2$s</string>
+    <string name="fee_placeholder">Fee: 0.00</string>
+    <string name="info_placeholder">Minutes / Vehicle</string>
+    <string name="category_placeholder">Fee category</string>
+    <string name="free_category">Free parking</string>
+    <string name="paid_category">Paid parking</string>
+    <string name="practice_notice">Practice rules only. History keeps the last result per day, not the daily total.</string>
+    <string name="back">Back</string>
+    <string name="error_empty">Enter parking duration</string>
+    <string name="error_vehicle">Select a vehicle type</string>
+    <string name="error_number">Enter a whole number within the int range</string>
+    <string name="error_nonnegative">Minutes must be zero or greater</string>
+    <string name="about">About parking practice</string>
+    <string name="about_message">Practice: first 30 minutes free. Each started hour after that costs 5 units for a small vehicle or 8 for a large vehicle. No daily cap. History keeps the latest result per day.</string>
+    <string name="language">Language / 语言</string>
+    <string name="english">English</string>
+    <string name="chinese">简体中文</string>
+    <string name="copy">Copy result</string>
+    <string name="copied">Result copied</string>
+    <string name="ok">OK</string>
+</resources>

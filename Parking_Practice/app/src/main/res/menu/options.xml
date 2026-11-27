@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--【布局】item，ID 为 menu_history，Java 通过该 ID 取得控件。-->
+    <item android:id="@+id/menu_history" android:title="@string/history_title" />
+    <!--【布局】item，ID 为 menu_about，Java 通过该 ID 取得控件。-->
+    <item android:id="@+id/menu_about" android:title="@string/about" />
+    <!--【布局】item：根据宽高、方向、约束或权重排列子控件。-->
+    <item android:title="@string/language">
+        <!--【布局】menu：根据宽高、方向、约束或权重排列子控件。-->
+        <menu>
+            <!--【布局】item，ID 为 menu_english，Java 通过该 ID 取得控件。-->
+            <item android:id="@+id/menu_english" android:title="@string/english" />
+            <!--【布局】item，ID 为 menu_chinese，Java 通过该 ID 取得控件。-->
+            <item android:id="@+id/menu_chinese" android:title="@string/chinese" />
+        </menu>
+    </item>
+</menu>

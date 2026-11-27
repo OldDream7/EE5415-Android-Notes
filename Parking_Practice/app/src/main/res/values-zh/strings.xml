@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--【双语】资源名与另一语言一致；格式占位符的参数类型和顺序也必须一致。-->
+    <string name="app_name">停车收费练习</string>
+    <string name="main_title">停车费用计算器</string>
+    <string name="minutes_hint">停车时长（整数分钟）</string>
+    <string name="vehicle_label">车辆类型</string>
+    <string name="small">小型车</string>
+    <string name="large">大型车</string>
+    <string name="calculate">计算费用</string>
+    <string name="report_title">停车费用报告</string>
+    <string name="fee_value">费用：%1$.2f 元</string>
+    <string name="info_value">时长：%1$d 分钟    车型：%2$s</string>
+    <string name="fee_placeholder">费用：0.00 元</string>
+    <string name="info_placeholder">时长 / 车型</string>
+    <string name="category_placeholder">收费类别</string>
+    <string name="free_category">免费停车</string>
+    <string name="paid_category">收费停车</string>
+    <string name="practice_notice">仅为练习规则。历史每天只保留最后一次结果，不是每日总支出。</string>
+    <string name="back">返回</string>
+    <string name="error_empty">请输入停车时长</string>
+    <string name="error_vehicle">请选择车辆类型</string>
+    <string name="error_number">请输入 int 范围内的整数</string>
+    <string name="error_nonnegative">停车分钟不能为负数</string>
+    <string name="about">关于停车练习</string>
+    <string name="about_message">练习假设：前 30 分钟免费，超出部分每开始 1 小时计费，小型车 5 元、大型车 8 元，无每日封顶。历史每天只保留最后一次结果。</string>
+    <string name="language">语言 / Language</string>
+    <string name="english">English</string>
+    <string name="chinese">简体中文</string>
+    <string name="copy">复制结果</string>
+    <string name="copied">已复制结果</string>
+    <string name="ok">确定</string>
+</resources>

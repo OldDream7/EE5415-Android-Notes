@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--【双语】资源名与另一语言一致；格式占位符的参数类型和顺序也必须一致。-->
+    <string name="history_title">Daily parking fee trend</string>
+    <string name="history_previous">Previous month</string>
+    <string name="history_next">Next month</string>
+    <string name="history_personal_label">My records · last fee per day, not daily total</string>
+    <string name="history_loading">Loading records…</string>
+    <string name="history_error">Unable to save or load parking records. Please retry.</string>
+    <string name="history_empty">No records this month. Calculate a fee to save a record.</string>
+    <string name="history_count">%1$d daily records</string>
+    <string name="history_axes">Fee (units) by day of month</string>
+    <string name="history_back">Back</string>
+    <string name="history_row_format">\n%1$s    Fee %2$.2f</string>
+</resources>
