@@ -1,45 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AS5 新增历史页文字 -->
-<!-- 【逐项】资源文件根元素，所有字符串/颜色/样式放在其中。 -->
+
 <resources>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_title。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_title">BMI trend</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_previous。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_previous">Previous month</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_next。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_next">Next month</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_personal_label。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_personal_label">My records · latest measurement per day</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_loading。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_loading">Loading records…</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_error。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_error">Unable to save or load BMI records. Please try again.</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_empty。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_empty">No records this month. Calculate BMI to save a daily record.</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_count。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_count">%1$d daily records</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_axes。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_axes">BMI by day of month</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 history_back。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="history_back">Back</string>
 </resources>

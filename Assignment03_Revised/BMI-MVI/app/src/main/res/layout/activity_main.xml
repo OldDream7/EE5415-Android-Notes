@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 【逐项】约束布局：各子控件用上下左右关系定位。
-声明 xmlns:android 命名空间；资源编译器据此前缀识别属性。
-声明 xmlns:app 命名空间；资源编译器据此前缀识别属性。
-声明 xmlns:tools 命名空间；资源编译器据此前缀识别属性。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 match_parent。
-控件内部四边留白，dp 是密度无关尺寸；当前值 24dp。
-仅供 Android Studio 预览关联 Activity，不负责运行时页面跳转；当前值 .MainActivity。 -->
+
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -16,18 +9,6 @@
     android:padding="24dp"
     tools:context=".MainActivity">
 
-    <!-- 【布局】ConstraintLayout 用左右/上下约束定位控件。margin 是外间距，padding 是内间距。 -->
-    <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/titleTextView。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-显示文字；@string 指向当前语言资源；当前值 @string/main_title。
-文字大小，sp 会随系统字体缩放；当前值 26sp。
-字体样式，bold 为加粗；当前值 bold。
-与上方约束位置之间的外间距；当前值 32dp。
-约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 Top_toTopOf 到 parent；parent 是父布局，@id 是另一个控件。 -->
 <TextView
         android:id="@+id/titleTextView"
         android:layout_width="wrap_content"
@@ -40,17 +21,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- 【代码关联】id 与 findViewById 对应；0dp 宽度服从左右约束，sp 控制字号，dp 控制尺寸。 -->
-    <!-- 【逐项】用户输入控件，与 MainActivity 的同名变量绑定。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/heightEditText。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-输入为空时显示的提示，实际输入后自动隐藏；当前值 @string/height_hint。
-键盘和输入类型，number 是整数，numberDecimal 允许小数；当前值 numberDecimal。
-与上方约束位置之间的外间距；当前值 32dp。
-约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 Top_toBottomOf 到 @id/titleTextView；parent 是父布局，@id 是另一个控件。 -->
 <EditText
         android:id="@+id/heightEditText"
         android:layout_width="0dp"
@@ -62,16 +32,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@id/titleTextView" />
 
-    <!-- 【逐项】用户输入控件，与 MainActivity 的同名变量绑定。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/weightEditText。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-输入为空时显示的提示，实际输入后自动隐藏；当前值 @string/weight_hint。
-键盘和输入类型，number 是整数，numberDecimal 允许小数；当前值 numberDecimal。
-与上方约束位置之间的外间距；当前值 16dp。
-约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 Top_toBottomOf 到 @id/heightEditText；parent 是父布局，@id 是另一个控件。 -->
 <EditText
         android:id="@+id/weightEditText"
         android:layout_width="0dp"
@@ -83,16 +43,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@id/heightEditText" />
 
-    <!-- 【逐项】用户输入控件，与 MainActivity 的同名变量绑定。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/ageEditText。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-输入为空时显示的提示，实际输入后自动隐藏；当前值 @string/age_hint。
-键盘和输入类型，number 是整数，numberDecimal 允许小数；当前值 number。
-与上方约束位置之间的外间距；当前值 16dp。
-约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 Top_toBottomOf 到 @id/weightEditText；parent 是父布局，@id 是另一个控件。 -->
 <EditText
         android:id="@+id/ageEditText"
         android:layout_width="0dp"
@@ -104,15 +54,6 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toBottomOf="@id/weightEditText" />
 
-    <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/genderLabel。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-显示文字；@string 指向当前语言资源；当前值 @string/gender_label。
-文字大小，sp 会随系统字体缩放；当前值 16sp。
-与上方约束位置之间的外间距；当前值 20dp。
-约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 Top_toBottomOf 到 @id/ageEditText；parent 是父布局，@id 是另一个控件。 -->
 <TextView
         android:id="@+id/genderLabel"
         android:layout_width="wrap_content"
@@ -123,15 +64,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/ageEditText" />
 
-    <!-- 【核心知识点】同组单选按钮互斥，Java 通过已选按钮 id 判断性别。 -->
-    <!-- 【逐项】单选按钮分组，同组最多选一项。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/genderRadioGroup。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-子控件排列方向：horizontal 横向，vertical 纵向；当前值 horizontal。
-与上方约束位置之间的外间距；当前值 8dp。
-约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 Top_toBottomOf 到 @id/genderLabel；parent 是父布局，@id 是另一个控件。 -->
 <RadioGroup
         android:id="@+id/genderRadioGroup"
         android:layout_width="wrap_content"
@@ -141,23 +73,12 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/genderLabel">
 
-        <!-- 【逐项】性别单选按钮，通过组或 isChecked 读取状态。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/maleRadioButton。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-显示文字；@string 指向当前语言资源；当前值 @string/male。 -->
 <RadioButton
             android:id="@+id/maleRadioButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/male" />
 
-        <!-- 【逐项】性别单选按钮，通过组或 isChecked 读取状态。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/femaleRadioButton。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-显示文字；@string 指向当前语言资源；当前值 @string/female。
-起始侧外间距；当前值 24dp。 -->
 <RadioButton
             android:id="@+id/femaleRadioButton"
             android:layout_width="wrap_content"
@@ -167,16 +88,6 @@
 
     </RadioGroup>
 
-    <!-- 【执行逻辑】按钮由 Java 注册监听器；改变 text 无须改 id，改 id 则须同步 Java。 -->
-    <!-- 【逐项】按钮，Java 中用 setOnClickListener 安装行为。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/calculateButton。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-显示文字；@string 指向当前语言资源；当前值 @string/calculate。
-与上方约束位置之间的外间距；当前值 28dp。
-约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
-约束 Top_toBottomOf 到 @id/genderRadioGroup；parent 是父布局，@id 是另一个控件。 -->
 <Button
         android:id="@+id/calculateButton"
         android:layout_width="wrap_content"

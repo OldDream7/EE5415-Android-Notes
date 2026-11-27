@@ -1,90 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AS5 唯一新增页面：月份按钮、折线图、日期明细；ScrollView 支持小屏和横屏。 -->
-<!-- 【逐项】滚动容器：报告较长或横屏空间不足时可滚动。
-声明 xmlns:android 命名空间；资源编译器据此前缀识别属性。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 match_parent。
-ScrollView 内容不足一屏时也填满可见区域；当前值 true。 -->
+
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
-    <!-- 【逐项】线性布局：按 orientation 依次排列子控件。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-子控件排列方向：horizontal 横向，vertical 纵向；当前值 vertical。
-控件内部四边留白，dp 是密度无关尺寸；当前值 20dp。 -->
+
 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
-        <!-- 【逐项】线性布局：按 orientation 依次排列子控件。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-当前容器内的内容或文字对齐方式；当前值 center_vertical。
-子控件排列方向：horizontal 横向，vertical 纵向；当前值 horizontal。 -->
+
 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
-            <!-- 【逐项】按钮，Java 中用 setOnClickListener 安装行为。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/month_previous。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
-LinearLayout 中分配剩余空间的权重；当前值 1。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-设置 android:minHeight 属性；当前值 48dp。
-显示文字；@string 指向当前语言资源；当前值 @string/history_previous。 -->
+
 <Button android:id="@+id/month_previous" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/history_previous" />
-            <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/history_month。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
-LinearLayout 中分配剩余空间的权重；当前值 1。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-当前容器内的内容或文字对齐方式；当前值 center。
-文字大小，sp 会随系统字体缩放；当前值 21sp。
-文字颜色，可直接写色值或引用颜色资源；当前值 #17364A。
-字体样式，bold 为加粗；当前值 bold。 -->
+
 <TextView android:id="@+id/history_month" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center" android:textSize="21sp" android:textColor="#17364A" android:textStyle="bold" />
-            <!-- 【逐项】按钮，Java 中用 setOnClickListener 安装行为。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/month_next。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
-LinearLayout 中分配剩余空间的权重；当前值 1。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-设置 android:minHeight 属性；当前值 48dp。
-显示文字；@string 指向当前语言资源；当前值 @string/history_next。 -->
+
 <Button android:id="@+id/month_next" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/history_next" />
         </LinearLayout>
-        <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/history_source。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-与上方约束位置之间的外间距；当前值 12dp。
-显示文字；@string 指向当前语言资源；当前值 @string/history_personal_label。
-文字颜色，可直接写色值或引用颜色资源；当前值 #17364A。
-文字大小，sp 会随系统字体缩放；当前值 16sp。
-字体样式，bold 为加粗；当前值 bold。 -->
+
 <TextView android:id="@+id/history_source" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/history_personal_label" android:textColor="#17364A" android:textSize="16sp" android:textStyle="bold" />
-        <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-与上方约束位置之间的外间距；当前值 8dp。
-显示文字；@string 指向当前语言资源；当前值 @string/history_axes。
-文字颜色，可直接写色值或引用颜色资源；当前值 #405563。
-文字大小，sp 会随系统字体缩放；当前值 14sp。 -->
+
 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/history_axes" android:textColor="#405563" android:textSize="14sp" />
-        <!-- 【逐项】定义 com.example.bmiassignment02.BmiTrendView 元素。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/history_chart。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 270dp。
-与上方约束位置之间的外间距；当前值 12dp。
-背景色或 drawable 资源；当前值 #FFFFFF。 -->
+
 <com.example.bmiassignment02.BmiTrendView android:id="@+id/history_chart" android:layout_width="match_parent" android:layout_height="270dp" android:layout_marginTop="12dp" android:background="#FFFFFF" />
-        <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/history_records。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-与上方约束位置之间的外间距；当前值 16dp。
-文字颜色，可直接写色值或引用颜色资源；当前值 #17364A。
-文字大小，sp 会随系统字体缩放；当前值 17sp。
-设置 android:lineSpacingExtra 属性；当前值 8dp。 -->
+
 <TextView android:id="@+id/history_records" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textColor="#17364A" android:textSize="17sp" android:lineSpacingExtra="8dp" />
-        <!-- 【逐项】按钮，Java 中用 setOnClickListener 安装行为。
-控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/history_back。
-宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
-高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
-设置 android:minHeight 属性；当前值 48dp。
-显示文字；@string 指向当前语言资源；当前值 @string/history_back。 -->
+
 <Button android:id="@+id/history_back" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/history_back" />
     </LinearLayout>
 </ScrollView>

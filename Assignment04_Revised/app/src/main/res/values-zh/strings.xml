@@ -1,162 +1,83 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- AS3 字符串资源，键名在中英文文件中相同。 -->
-<!-- 【逐项】资源文件根元素，所有字符串/颜色/样式放在其中。 -->
+
 <resources>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 app_name。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="app_name">BMI_Assignment02</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 main_title。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="main_title">BMI 计算器</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 height_hint。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="height_hint">身高（厘米）</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 weight_hint。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="weight_hint">体重（公斤）</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 age_hint。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="age_hint">年龄</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 gender_label。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="gender_label">性别</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 male。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="male">男</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 female。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="female">女</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 calculate。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="calculate">计算 BMI</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 report_title。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="report_title">BMI 报告</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 bmi_value。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="bmi_value">BMI：%1$.2f</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 info_value。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="info_value">年龄：%1$d    性别：%2$s</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 category_placeholder。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="category_placeholder">BMI 类别</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 info_placeholder。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="info_placeholder">年龄 / 性别</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 bmi_placeholder。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="bmi_placeholder">BMI：0.00</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 back。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="back">返回</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 normal。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="normal">体重适中</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 underweight。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="underweight">过轻</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 overweight。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="overweight">过重</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 obese。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="obese">肥胖</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 acceptable。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="acceptable">体重适中</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 severe_under。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="severe_under">严重过轻</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 severe_over。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="severe_over">严重过重</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 unsupported。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="unsupported">不支持的年龄</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 warning_message。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="warning_message">⚠ 警告
 此 BMI 属于严重体重异常类别。</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 complete_message。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="complete_message">BMI 评估已完成。</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 error_empty。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="error_empty">请输入身高、体重和年龄</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 error_gender。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="error_gender">请选择性别</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 error_number。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="error_number">请输入有效数字</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 error_positive。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="error_positive">请输入有限的正数</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 error_age。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="error_age">儿童 BMI 表只适用于 6 至 18 岁</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 about。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="about">关于 BMI</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 about_message。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="about_message">BMI = 体重（公斤）/ 身高（米）²。18 岁以上使用课程成人表，6–18 岁按年龄和性别使用儿童表。</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 language。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="language">语言 / Language</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 english。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="english">English</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 chinese。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="chinese">简体中文</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 copy。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="copy">复制结果</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 copied。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="copied">已复制结果</string>
-    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 ok。
-文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+
 <string name="ok">确定</string>
 </resources>

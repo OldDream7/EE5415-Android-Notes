@@ -1,80 +1,76 @@
-package com.example.bmiassignment02;  // 【逐行】声明当前包名；保持与本项目 Java 目录及类的相互引用一致。
+package com.example.bmiassignment02;
 
-import android.content.Intent;  // 【逐行】引入 Intent 的类型定义，便于后面直接使用短类名。
-import android.os.Bundle;  // 【逐行】引入 Bundle 的类型定义，便于后面直接使用短类名。
-import android.widget.*;  // 【逐行】引入 * 的类型定义；星号允许使用该包内多种类型，不包含子包。
+import android.content.Intent;
+import android.os.Bundle;
+import android.widget.*;
 
-import androidx.lifecycle.ViewModelProvider;  // 【逐行】引入 ViewModelProvider 的类型定义，便于后面直接使用短类名。
+import androidx.lifecycle.ViewModelProvider;
 
-/** 【AS3 架构改动】保留 AS2 控件和变量名。按钮读取输入后交给 Store，结果仍用原 Intent 三个键传递。 */
-public class MainActivity extends SupportActivity {  // 【逐行】定义 MainActivity；负责输入页显示、读取控件和响应按钮。
-    // 【继承 AS2 / 核心知识点】EditText 是输入框；身高用厘米、体重用公斤，变量名与 PPT 对照。
-    EditText heightEditText;  // 【逐行】声明 heightEditText：身高输入框；先保留字段/局部变量，稍后在对应位置赋值。
-    EditText weightEditText;  // 【逐行】声明 weightEditText：体重输入框；先保留字段/局部变量，稍后在对应位置赋值。
-    EditText ageEditText;  // 【逐行】声明 ageEditText：年龄输入框；先保留字段/局部变量，稍后在对应位置赋值。
+public class MainActivity extends SupportActivity {
 
-    RadioGroup genderRadioGroup;  // 【逐行】声明 genderRadioGroup：性别单选组；先保留字段/局部变量，稍后在对应位置赋值。
-    RadioButton maleRadioButton;  // 【逐行】声明 maleRadioButton：男性单选按钮；先保留字段/局部变量，稍后在对应位置赋值。
-    RadioButton femaleRadioButton;  // 【逐行】声明 femaleRadioButton：女性单选按钮；先保留字段/局部变量，稍后在对应位置赋值。
+    EditText heightEditText;
+    EditText weightEditText;
+    EditText ageEditText;
 
-    Button calculateButton;  // 【逐行】声明 calculateButton：计算按钮；先保留字段/局部变量，稍后在对应位置赋值。
+    RadioGroup genderRadioGroup;
+    RadioButton maleRadioButton;
+    RadioButton femaleRadioButton;
 
-    private BmiStore store;  // 【逐行】声明 store：store；先保留字段/局部变量，稍后在对应位置赋值。
+    Button calculateButton;
 
-    // 【继承 AS2 / 执行逻辑】首次创建和旋转重建时执行，先父类、布局，再绑定控件。
-    @Override  // 【逐行】标记重写父类/接口方法；方法名或参数不匹配时编译器会报错。
-    protected void onCreate(Bundle savedInstanceState) {  // 【逐行】定义 onCreate：Activity 创建或重建时绑定页面；若在数据库帮助类中则是首次建表回调。
-        super.onCreate(savedInstanceState);  // 【逐行】调用父类同名生命周期/绘制方法，保留 Android 默认处理。
-        setContentView(R.layout.activity_main);  // 【逐行】载入本 Activity 的布局，横屏时系统自动选 layout-land 同名资源。
-        // 【代码关联】R.id 对应 XML 的 @+id；setContentView 必须在 findViewById 之前。
-        heightEditText = findViewById(R.id.heightEditText);  // 【逐行】把 XML 中的 heightEditText 控件绑定给身高输入框。
-        weightEditText = findViewById(R.id.weightEditText);  // 【逐行】把 XML 中的 weightEditText 控件绑定给体重输入框。
-        ageEditText = findViewById(R.id.ageEditText);  // 【逐行】把 XML 中的 ageEditText 控件绑定给年龄输入框。
+    private BmiStore store;
 
-        genderRadioGroup = findViewById(R.id.genderRadioGroup);  // 【逐行】把 XML 中的 genderRadioGroup 控件绑定给性别单选组。
-        maleRadioButton = findViewById(R.id.maleRadioButton);  // 【逐行】把 XML 中的 maleRadioButton 控件绑定给男性单选按钮。
-        femaleRadioButton = findViewById(R.id.femaleRadioButton);  // 【逐行】把 XML 中的 femaleRadioButton 控件绑定给女性单选按钮。
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
 
-        calculateButton = findViewById(R.id.calculateButton);  // 【逐行】把 XML 中的 calculateButton 控件绑定给计算按钮。
+        heightEditText = findViewById(R.id.heightEditText);
+        weightEditText = findViewById(R.id.weightEditText);
+        ageEditText = findViewById(R.id.ageEditText);
 
-        store = new ViewModelProvider(this).get(BmiStore.class);  // 【逐行】取得归属于当前 Activity 的store，旋转重建时复用同一实例。
-        store.state()  // 【逐行】取得 MVI 只读 LiveData，下一行继续注册观察者。
-                .observe(  // 【逐行】按 Activity 生命周期观察 LiveData，新值会交给回调渲染。
-                        this,  // 【逐行】将当前 Activity 作为生命周期观察者或 Context 传入，具体角色看外层方法。
-                        state -> {  // 【逐行】lambda 回调的入口；这里的代码到点击、状态更新或后台任务执行时才运行。
-                            if (state.result != null) {  // 【逐行】条件判断 state.result != null；成立时执行本分支。
-                                store.dispatch(BmiIntent.consume());  // 【逐行】发送消费操作，清空已处理结果，防止重建后重复跳转。
-                                showCalculation(state.result);  // 【逐行】从 MVI 状态快照取结果，交给页面统一展示。
+        genderRadioGroup = findViewById(R.id.genderRadioGroup);
+        maleRadioButton = findViewById(R.id.maleRadioButton);
+        femaleRadioButton = findViewById(R.id.femaleRadioButton);
+
+        calculateButton = findViewById(R.id.calculateButton);
+
+        store = new ViewModelProvider(this).get(BmiStore.class);
+        store.state()
+                .observe(
+                        this,
+                        state -> {
+                            if (state.result != null) {
+                                store.dispatch(BmiIntent.consume());
+                                showCalculation(state.result);
                             }
                         });
-        // 【继承 AS2 / 考试修改点】lambda 在点击时执行；修改按钮行为从这里追踪。
-        // 输入文本先 trim，检查与单位换算已迁移到 BmiCalculator，避免每个架构重复公式。
-        calculateButton.setOnClickListener(  // 【逐行】注册点击回调，里面的代码在用户点击时才执行。
-                v -> {  // 【逐行】lambda 回调的入口；这里的代码到点击、状态更新或后台任务执行时才运行。
-                    // 【代码关联】这四项输入与 AS2 一致，公式与检查移到 BmiCalculator。
-                    String heightStr = heightEditText.getText().toString().trim();  // 【逐行】读取身高输入文本；toString 转成字符串，trim 去掉首尾空白。
-                    String weightStr = weightEditText.getText().toString().trim();  // 【逐行】读取体重输入文本；toString 转成字符串，trim 去掉首尾空白。
-                    String ageStr = ageEditText.getText().toString().trim();  // 【逐行】读取年龄输入文本；toString 转成字符串，trim 去掉首尾空白。
-                    String gender =  // 【逐行】开始给性别英文标识赋值，具体表达式继续写在下面几行。
-                            genderRadioGroup.getCheckedRadioButtonId() == -1  // 【逐行】单选组返回 -1 表示尚未选择性别。
-                                    ? null  // 【逐行】继续上一行的运算或条件选择；与前后行合起来才是一条完整表达式。
-                                    : maleRadioButton.isChecked() ? "Male" : "Female";  // 【逐行】继续上一行的运算或条件选择；与前后行合起来才是一条完整表达式。
-                    store.dispatch(BmiIntent.submit(heightStr, weightStr, ageStr, gender));  // 【逐行】在线程池提交网络任务，并保存 Future 以便取消。
+
+        calculateButton.setOnClickListener(
+                v -> {
+
+                    String heightStr = heightEditText.getText().toString().trim();
+                    String weightStr = weightEditText.getText().toString().trim();
+                    String ageStr = ageEditText.getText().toString().trim();
+                    String gender =
+                            genderRadioGroup.getCheckedRadioButtonId() == -1
+                                    ? null
+                                    : maleRadioButton.isChecked() ? "Male" : "Female";
+                    store.dispatch(BmiIntent.submit(heightStr, weightStr, ageStr, gender));
                 });
     }
 
-    public void showCalculation(BmiCalculator.Calculation result) {  // 【逐行】定义 showCalculation：消费计算结果：错误时提示，成功时按原 Intent 键打开报告。
-        if (result.error != 0) {  // 【逐行】条件判断 result.error != 0；成立时执行本分支。
-            Toast.makeText(this, result.error, Toast.LENGTH_SHORT).show();  // 【逐行】创建短暂提示 Toast，后面调用 show 才显示。
-            return;  // 【逐行】提前退出当前方法；后面的计算、写库或跳转不会继续。
+    public void showCalculation(BmiCalculator.Calculation result) {
+        if (result.error != 0) {
+            Toast.makeText(this, result.error, Toast.LENGTH_SHORT).show();
+            return;
         }
-        // 【保留 AS2】同样的 Activity、Intent 键名和数值类型，报告页读取方式保持连续。
-        Intent intent = new Intent(MainActivity.this, ReportActivity.class);  // 【逐行】创建Intent 并保存为页面跳转 Intent 或当前业务操作（看本方法参数类型）；后续复用该对象。
-        // 【继承 AS2 / 代码关联】键名大小写和类型须与报告读取一致；新增字段两端成对添加。
-        // 显式 Intent 的目标 Activity 必须在 AndroidManifest.xml 登记。
-        intent.putExtra("BMI", result.bmi);  // 【逐行】把数值写入 Intent；键名与报告读取端的大小写和类型必须一致。
-        intent.putExtra("AGE", result.age);  // 【逐行】把数值写入 Intent；键名与报告读取端的大小写和类型必须一致。
-        intent.putExtra("GENDER", result.gender);  // 【逐行】把数值写入 Intent；键名与报告读取端的大小写和类型必须一致。
-        startActivity(intent);  // 【逐行】启动已在 Manifest 登记的目标 Activity。
+
+        Intent intent = new Intent(MainActivity.this, ReportActivity.class);
+
+        intent.putExtra("BMI", result.bmi);
+        intent.putExtra("AGE", result.age);
+        intent.putExtra("GENDER", result.gender);
+        startActivity(intent);
     }
 }

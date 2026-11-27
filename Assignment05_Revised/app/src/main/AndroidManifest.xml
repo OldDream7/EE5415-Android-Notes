@@ -1,25 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 【逐项】应用组件与权限的清单根元素。
-声明 xmlns:android 命名空间；资源编译器据此前缀识别属性。
-声明 xmlns:tools 命名空间；资源编译器据此前缀识别属性。 -->
+
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- 【核心知识点】清单登记 Activity、主题和图标。MAIN/LAUNCHER 指定桌面启动入口。 -->
-    <!-- AS4：联网权限在清单声明，实际请求放后台线程。 -->
-    <!-- 【逐项】声明系统权限；联网需要 INTERNET。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 android.permission.INTERNET。 -->
 <uses-permission android:name="android.permission.INTERNET" />
-    <!-- 【逐项】应用级图标、名称、备份和主题配置。
-是否允许系统备份应用数据；当前值 true。
-新版系统的数据导出/备份规则资源；当前值 @xml/data_extraction_rules。
-传统完整备份规则资源；当前值 @xml/backup_rules。
-正常应用图标；当前值 @mipmap/ic_launcher。
-应用或组件显示名称；当前值 BMI_Assignment02。
-圆形应用图标；当前值 @mipmap/ic_launcher_round。
-是否支持从右到左的界面方向；当前值 true。
-应用或组件使用的主题；当前值 @style/Theme.BMI_Assignment02。
-设置 tools:targetApi 属性；当前值 31。 -->
+
 <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -31,37 +16,23 @@
         android:theme="@style/Theme.BMI_Assignment02"
         tools:targetApi="31">
 
-        <!-- 【逐项】登记页面类，否则不能通过 Intent 正常打开。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 .HistoryActivity。
-是否允许其他 App 启动组件；带启动器过滤器的 Activity 需要明确声明；当前值 false。 -->
 <activity android:name=".HistoryActivity" android:exported="false" />
-        <!-- 【逐项】登记页面类，否则不能通过 Intent 正常打开。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 .ReportActivity。
-是否允许其他 App 启动组件；带启动器过滤器的 Activity 需要明确声明；当前值 false。 -->
+
 <activity
             android:name=".ReportActivity"
             android:exported="false" />
 
-        <!-- 【逐项】登记页面类，否则不能通过 Intent 正常打开。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 .MainActivity。
-是否允许其他 App 启动组件；带启动器过滤器的 Activity 需要明确声明；当前值 true。 -->
 <activity
             android:name=".MainActivity"
             android:exported="true">
 
-            <!-- 【逐项】声明组件能响应的 Intent 行为。 -->
 <intent-filter>
-                <!-- 【逐项】过滤器中的动作，MAIN 表示应用主入口。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 android.intent.action.MAIN。 -->
+
 <action android:name="android.intent.action.MAIN" />
-                <!-- 【逐项】过滤器类别，LAUNCHER 让主入口出现在启动器。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 android.intent.category.LAUNCHER。 -->
+
 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
 
-            <!-- 【逐项】定义 meta-data 元素。
-组件类名、权限名或资源键，含义取决于所在标签；当前值 android.app.lib_name。
-该元数据或配置项的具体值；当前值 。 -->
 <meta-data
                 android:name="android.app.lib_name"
                 android:value="" />
