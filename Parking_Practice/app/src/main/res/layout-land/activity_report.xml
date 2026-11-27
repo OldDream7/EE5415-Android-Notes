@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="24dp" android:id="@+id/reportRoot">
+        
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingEnd="24dp">
+            
+            <TextView android:id="@+id/reportTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/report_title" android:textSize="28sp" android:textStyle="bold" />
+        </LinearLayout>
+        
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:orientation="vertical">
+            
+            <TextView android:id="@+id/feeTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/fee_placeholder" android:textSize="30sp" android:textStyle="bold" />
+            
+            <TextView android:id="@+id/infoTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/info_placeholder" android:textSize="16sp" />
+            
+            <TextView android:id="@+id/categoryTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:text="@string/category_placeholder" android:textSize="24sp" android:textStyle="bold" android:padding="16dp" />
+            
+            <TextView android:id="@+id/warningTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:textSize="18sp" android:textStyle="bold" android:padding="16dp" />
+            
+            <include layout="@layout/report_advice" />
+            
+            <Button android:id="@+id/backButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/back" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

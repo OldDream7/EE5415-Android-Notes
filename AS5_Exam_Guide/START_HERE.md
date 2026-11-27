@@ -8,6 +8,7 @@
 
 | 现在卡在哪里 | 打开这里 |
 |---|---|
+| 不清楚各 XML 的职责与修改时机 | [XML 文件职责](XML_GUIDE.md) |
 | 机房怎么打开并运行原作业 | [机考项目导入速查](SCHOOL_IMPORT.md) |
 | 工程名改了，哪些名字必须跟着改 | [项目改名和包名](PROJECT_RENAMING.md) |
 | 想先知道 AS5 各个文件负责什么 | [AS5 文件与执行顺序](AS5_CHANGE_GUIDE.md#先认清两条执行路线) |
@@ -33,3 +34,5 @@
 你提供的规则允许在浏览器查看 GitHub，禁止考试中下载或克隆整个项目，并禁止考试中使用 AI。教授也强调要掌握新建工程到构建测试的完整流程。因此这里提供文件定位和修改方法，不把“能打开旧工程”当作完整准备。
 
 本地资料位于 `D:/AndroidStudioProjects/11.25/AS5_Exam_Guide`；对应 GitHub 的 `no-comments/AS5_Exam_Guide`。机房打开步骤见 [机考项目导入速查](SCHOOL_IMPORT.md)，记录你实测 AS2 可用的 JDK 17 和模拟器配置；这次不改 SDK、Gradle 或作业代码。
+
+[停车费完整练习与 AS5 对照](https://github.com/OldDream7/EE5415-Android-Notes/blob/main/Parking_Practice/README.md)：包含可运行的 MVVM 工程、中文注释版与无注释版。

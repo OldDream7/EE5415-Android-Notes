@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp" tools:context=".MainActivity">
+        
+        <TextView android:id="@+id/titleTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/main_title" android:textSize="26sp" android:textStyle="bold" android:layout_marginTop="32dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        
+        <EditText android:id="@+id/minutesEditText" android:layout_width="0dp" android:layout_height="wrap_content" android:hint="@string/minutes_hint" android:inputType="number" android:layout_marginTop="32dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/titleTextView" android:minHeight="48dp" />
+        
+        <TextView android:id="@+id/vehicleLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/vehicle_label" android:textSize="16sp" android:layout_marginTop="20dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/minutesEditText" />
+        
+        <RadioGroup android:id="@+id/vehicleRadioGroup" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/vehicleLabel">
+            
+            <RadioButton android:id="@+id/smallRadioButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/small" />
+            
+            <RadioButton android:id="@+id/largeRadioButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/large" android:layout_marginStart="24dp" />
+        </RadioGroup>
+        
+        <Button android:id="@+id/calculateButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/calculate" android:layout_marginTop="28dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/vehicleRadioGroup" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

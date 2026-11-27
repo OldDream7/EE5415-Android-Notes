@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/reportRoot" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp" tools:context=".ReportActivity">
+        
+        <TextView android:id="@+id/reportTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_title" android:textSize="28sp" android:textStyle="bold" android:layout_marginTop="48dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        
+        <TextView android:id="@+id/feeTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/fee_placeholder" android:textSize="30sp" android:textStyle="bold" android:layout_marginTop="48dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/reportTitle" />
+        
+        <TextView android:id="@+id/infoTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/info_placeholder" android:textSize="16sp" android:layout_marginTop="18dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/feeTextView" />
+        
+        <TextView android:id="@+id/categoryTextView" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center" android:text="@string/category_placeholder" android:textSize="24sp" android:textStyle="bold" android:padding="16dp" android:layout_marginTop="30dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/infoTextView" />
+        
+        <TextView android:id="@+id/warningTextView" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center" android:textSize="18sp" android:textStyle="bold" android:padding="16dp" android:layout_marginTop="20dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/categoryTextView" />
+        
+        <Button android:id="@+id/backButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/back" android:layout_marginTop="40dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/advicePanel" />
+        
+        <include layout="@layout/report_advice" android:id="@+id/advicePanel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="16dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/warningTextView" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

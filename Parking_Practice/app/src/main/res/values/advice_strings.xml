@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="menu_advice_key" type="id" />
+    <string name="advice_title">Optional AI parking explanation</string>
+    <string name="advice_idle">Calculation works offline. Requesting explanations sends minutes, vehicle type and fee to DeepSeek.</string>
+    <string name="advice_request">Get suggestions</string>
+    <string name="advice_refresh">Refresh suggestions</string>
+    <string name="advice_loading">Getting suggestions…</string>
+    <string name="advice_key">DeepSeek API Key</string>
+    <string name="advice_change_key">Change DeepSeek API Key</string>
+    <string name="advice_key_description">The key stays in this report session. Requesting explanations sends parking minutes, vehicle type and fee to DeepSeek.</string>
+    <string name="advice_key_required">Enter a valid API Key.</string>
+    <string name="advice_auth_error">DeepSeek rejected the API Key. Use the menu to change it and retry.</string>
+    <string name="advice_balance_error">The DeepSeek account has insufficient API balance.</string>
+    <string name="advice_rate_error">Too many requests. Try again shortly.</string>
+    <string name="advice_service_error">DeepSeek could not complete the request. Try again later.</string>
+    <string name="advice_network_error">Could not reach DeepSeek. Check the connection and try again.</string>
+    <string name="advice_bad_response">DeepSeek returned an unreadable response. Try again.</string>
+    <string name="advice_note">Fictional coursework rules, not actual parking rates or regulations.</string>
+</resources>

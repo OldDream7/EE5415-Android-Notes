@@ -10,6 +10,11 @@
 
 **[AS5 MVVM 新指南](AS5_Exam_Guide/START_HERE.md)**：[项目改名与包名](AS5_Exam_Guide/PROJECT_RENAMING.md)、[机房导入实测步骤](AS5_Exam_Guide/SCHOOL_IMPORT.md)，以及计算、存储、图表和网络的修改路线。旧 AS2 指南继续保留。
 
+
+**[停车费完整练习](Parking_Practice/README.md)**：沿用 AS5 MVVM，提供逐文件修改对照、代码索引、输入记忆、SQLite、折线图和可选网络解释。
+
+**[XML 职责与修改时机](AS5_Exam_Guide/XML_GUIDE.md)**：24 个 XML 按页面、文字、菜单、主题和配置分组。
+
 | 版本 | 工程 |
 |---|---|
 | AS2 | [原 AS2 流程](Assignment02_Annotated) |
