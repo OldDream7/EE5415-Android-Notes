@@ -1,0 +1,35 @@
+<!-- 【逐项】资源文件根元素，所有字符串/颜色/样式放在其中。
+声明 xmlns:tools 命名空间；资源编译器据此前缀识别属性。 -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <!-- 【逐项】样式/主题，将多项显示属性集中配置。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 Theme.BMI_Assignment02。
+主题继承的父样式；当前值 Theme.MaterialComponents.DayNight.DarkActionBar。 -->
+<style name="Theme.BMI_Assignment02" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 colorPrimary。 -->
+<item name="colorPrimary">@color/purple_200</item>
+        <!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 colorPrimaryVariant。 -->
+<item name="colorPrimaryVariant">@color/purple_700</item>
+        <!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 colorOnPrimary。 -->
+<item name="colorOnPrimary">@color/black</item>
+        <!-- Secondary brand color. -->
+        <!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 colorSecondary。 -->
+<item name="colorSecondary">@color/teal_200</item>
+        <!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 colorSecondaryVariant。 -->
+<item name="colorSecondaryVariant">@color/teal_200</item>
+        <!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 colorOnSecondary。 -->
+<item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 android:statusBarColor。 -->
+<item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>

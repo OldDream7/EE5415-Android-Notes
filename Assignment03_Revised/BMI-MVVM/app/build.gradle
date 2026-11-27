@@ -1,0 +1,45 @@
+// 【核心知识点】compileSdk 是编译 API，minSdk 是最低运行 API，targetSdk 控制兼容行为。
+// namespace 对应 R 资源类，applicationId 标识安装包；本注释版保留 AS2 原值。
+// 【考试修改点】依赖写 dependencies，权限写 Manifest，布局控件写 res/layout。
+plugins {  // 【逐行】声明本工程需要启用的 Gradle 插件。
+    id 'com.android.application'  // 【逐行】应用 Android App 插件，使工程能打包 APK。
+}
+
+android {  // 【逐行】Android 构建配置块；下面的设置作用于 app 模块。
+    namespace 'com.example.bmiassignment02'  // 【逐行】指定 R 等生成类所属包；保持与源码引用一致。
+    compileSdk 32  // 【逐行】编译时可使用的 Android API 版本，不等于最低运行版本。
+
+    defaultConfig {  // 【逐行】各构建变体共用的默认配置。
+        applicationId "com.example.bmiassignment02"  // 【逐行】Android 安装包唯一标识；本系列刻意保持相同，安装会互相替换。
+        minSdk 21  // 【逐行】允许安装的最低 Android API；此系列保持 21。
+        targetSdk 32  // 【逐行】声明已适配的系统行为版本。
+        versionCode 1  // 【逐行】用于安装更新比较的内部整数版本号。
+        versionName "1.0"  // 【逐行】向用户显示的版本字符串。
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"  // 【逐行】指定在设备/模拟器运行测试的 Runner。
+    }
+
+    buildTypes {  // 【逐行】分别配置 debug、release 等构建类型。
+        release {  // 【逐行】正式构建的专属设置。
+            minifyEnabled false  // 【逐行】是否进行代码压缩/混淆；false 时不启用。
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'  // 【逐行】指定系统及自定义混淆规则文件。
+        }
+    }
+    compileOptions {  // 【逐行】Java 编译兼容选项。
+        sourceCompatibility JavaVersion.VERSION_1_8  // 【逐行】允许使用的 Java 源码语法级别。
+        targetCompatibility JavaVersion.VERSION_1_8  // 【逐行】编译生成的 Java 字节码兼容级别。
+    }
+}
+
+dependencies {  // 【逐行】本模块要使用的库和测试依赖。
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.3.1'  // 【逐行】主代码依赖；lifecycle 提供 LiveData/ViewModel，其余用于界面。
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.3.1'  // 【逐行】主代码依赖；lifecycle 提供 LiveData/ViewModel，其余用于界面。
+
+    implementation 'androidx.appcompat:appcompat:1.4.1'  // 【逐行】主代码依赖；lifecycle 提供 LiveData/ViewModel，其余用于界面。
+    implementation 'com.google.android.material:material:1.6.0'  // 【逐行】主代码依赖；lifecycle 提供 LiveData/ViewModel，其余用于界面。
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'  // 【逐行】主代码依赖；lifecycle 提供 LiveData/ViewModel，其余用于界面。
+
+    testImplementation 'junit:junit:4.13.2'  // 【逐行】只用于本机 JVM 单元测试的依赖。
+    androidTestImplementation 'androidx.test.ext:junit:1.1.3'  // 【逐行】只用于设备端测试的依赖。
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.4.0'  // 【逐行】只用于设备端测试的依赖。
+}

@@ -1,0 +1,7 @@
+<!-- 【逐项】资源文件根元素，所有字符串/颜色/样式放在其中。 -->
+<resources>
+    <!-- 【逐项】字符串资源，name 是 Java R.string 与 XML 引用的共同键。
+组件类名、权限名或资源键，含义取决于所在标签；当前值 app_name。
+文字正文保持原样；%s、%d、%.2f 等占位符需与 getString/String.format 的参数顺序匹配。 -->
+<string name="app_name">BMI_Assignment02</string>
+</resources>

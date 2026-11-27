@@ -1,0 +1,6 @@
+// 【代码关联】根项目构建配置，Gradle 版本在 gradle/wrapper/gradle-wrapper.properties。
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+plugins {  // 【逐行】声明本工程需要启用的 Gradle 插件。
+    id 'com.android.application' version '7.3.1' apply false  // 【逐行】应用 Android App 插件，使工程能打包 APK。
+    id 'com.android.library' version '7.3.1' apply false  // 【逐行】本项配置 id 'com.android.library' version '7.3.1' apply false；保持当前值以使用原 AS2 的构建环境。
+}

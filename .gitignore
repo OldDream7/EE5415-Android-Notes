@@ -1,0 +1,20 @@
+# 机器配置、构建缓存与产物
+**/.gradle/
+**/.idea/
+**/build/
+**/local.properties
+**/*.iml
+**/captures/
+**/.cxx/
+**/APK/
+**/apk/
+*.apk
+*.zip
+*.log
+__pycache__/
+.env
+.env.*
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db

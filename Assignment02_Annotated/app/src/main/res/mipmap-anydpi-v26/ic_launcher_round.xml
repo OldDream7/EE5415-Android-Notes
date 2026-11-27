@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【逐项】自适应应用图标，组合前景与背景图层。
+声明 xmlns:android 命名空间；资源编译器据此前缀识别属性。 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 【逐项】图标背景层。
+设置 android:drawable 属性；当前值 @drawable/ic_launcher_background。 -->
+<background android:drawable="@drawable/ic_launcher_background" />
+    <!-- 【逐项】图标前景层。
+设置 android:drawable 属性；当前值 @drawable/ic_launcher_foreground。 -->
+<foreground android:drawable="@drawable/ic_launcher_foreground" />
+</adaptive-icon>

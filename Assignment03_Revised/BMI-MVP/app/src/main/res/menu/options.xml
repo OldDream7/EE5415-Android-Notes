@@ -1,0 +1,15 @@
+<!-- 【逐项】菜单定义，子 item 对应可点击项目或子菜单。
+声明 xmlns:android 命名空间；资源编译器据此前缀识别属性。 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"><!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/menu_about。
+菜单项显示标题；@string 支持语言切换；当前值 @string/about。 -->
+<item android:id="@+id/menu_about" android:title="@string/about"/><!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+菜单项显示标题；@string 支持语言切换；当前值 @string/language。 -->
+<item android:title="@string/language"><!-- 【逐项】菜单定义，子 item 对应可点击项目或子菜单。 -->
+<menu><!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/menu_english。
+菜单项显示标题；@string 支持语言切换；当前值 @string/english。 -->
+<item android:id="@+id/menu_english" android:title="@string/english"/><!-- 【逐项】菜单项目或样式条目，具体作用取决于父元素。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/menu_chinese。
+菜单项显示标题；@string 支持语言切换；当前值 @string/chinese。 -->
+<item android:id="@+id/menu_chinese" android:title="@string/chinese"/></menu></item></menu>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 【逐项】滚动容器：报告较长或横屏空间不足时可滚动。
+声明 xmlns:android 命名空间；资源编译器据此前缀识别属性。
+声明 xmlns:app 命名空间；资源编译器据此前缀识别属性。
+声明 xmlns:ns1 命名空间；资源编译器据此前缀识别属性。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 match_parent。
+ScrollView 内容不足一屏时也填满可见区域；当前值 true。 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:ns1="http://schemas.android.com/tools" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <!-- 【逐项】约束布局：各子控件用上下左右关系定位。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/reportRoot。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 match_parent。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
+控件内部四边留白，dp 是密度无关尺寸；当前值 24dp。
+仅供 Android Studio 预览关联 Activity，不负责运行时页面跳转；当前值 .ReportActivity。 -->
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/reportRoot" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="24dp" ns1:context=".ReportActivity">
+        <!-- 【布局】ConstraintLayout 用左右/上下约束定位控件。margin 是外间距，padding 是内间距。 -->
+        <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/reportTitle。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
+显示文字；@string 指向当前语言资源；当前值 @string/report_title。
+文字大小，sp 会随系统字体缩放；当前值 28sp。
+字体样式，bold 为加粗；当前值 bold。
+与上方约束位置之间的外间距；当前值 48dp。
+约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 Top_toTopOf 到 parent；parent 是父布局，@id 是另一个控件。 -->
+<TextView android:id="@+id/reportTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_title" android:textSize="28sp" android:textStyle="bold" android:layout_marginTop="48dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/bmiTextView。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
+显示文字；@string 指向当前语言资源；当前值 @string/bmi_placeholder。
+文字大小，sp 会随系统字体缩放；当前值 30sp。
+字体样式，bold 为加粗；当前值 bold。
+与上方约束位置之间的外间距；当前值 48dp。
+约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 Top_toBottomOf 到 @id/reportTitle；parent 是父布局，@id 是另一个控件。 -->
+<TextView android:id="@+id/bmiTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bmi_placeholder" android:textSize="30sp" android:textStyle="bold" android:layout_marginTop="48dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/reportTitle" />
+        <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/infoTextView。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
+显示文字；@string 指向当前语言资源；当前值 @string/info_placeholder。
+文字大小，sp 会随系统字体缩放；当前值 16sp。
+与上方约束位置之间的外间距；当前值 18dp。
+约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 Top_toBottomOf 到 @id/bmiTextView；parent 是父布局，@id 是另一个控件。 -->
+<TextView android:id="@+id/infoTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/info_placeholder" android:textSize="16sp" android:layout_marginTop="18dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/bmiTextView" />
+        <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/categoryTextView。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
+当前容器内的内容或文字对齐方式；当前值 center。
+显示文字；@string 指向当前语言资源；当前值 @string/category_placeholder。
+文字大小，sp 会随系统字体缩放；当前值 24sp。
+字体样式，bold 为加粗；当前值 bold。
+控件内部四边留白，dp 是密度无关尺寸；当前值 16dp。
+与上方约束位置之间的外间距；当前值 30dp。
+约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 Top_toBottomOf 到 @id/infoTextView；parent 是父布局，@id 是另一个控件。 -->
+<TextView android:id="@+id/categoryTextView" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center" android:text="@string/category_placeholder" android:textSize="24sp" android:textStyle="bold" android:padding="16dp" android:layout_marginTop="30dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/infoTextView" />
+        <!-- 【逐项】文字显示控件，由资源或 Java setText 提供内容。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/warningTextView。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
+当前容器内的内容或文字对齐方式；当前值 center。
+文字大小，sp 会随系统字体缩放；当前值 18sp。
+字体样式，bold 为加粗；当前值 bold。
+控件内部四边留白，dp 是密度无关尺寸；当前值 16dp。
+与上方约束位置之间的外间距；当前值 20dp。
+约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 Top_toBottomOf 到 @id/categoryTextView；parent 是父布局，@id 是另一个控件。 -->
+<TextView android:id="@+id/warningTextView" android:layout_width="0dp" android:layout_height="wrap_content" android:gravity="center" android:textSize="18sp" android:textStyle="bold" android:padding="16dp" android:layout_marginTop="20dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/categoryTextView" />
+        <!-- 【执行逻辑】按钮由 Java 注册监听器；改变 text 无须改 id，改 id 则须同步 Java。 -->
+        <!-- 【逐项】按钮，Java 中用 setOnClickListener 安装行为。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/backButton。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 wrap_content。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
+显示文字；@string 指向当前语言资源；当前值 @string/back。
+与上方约束位置之间的外间距；当前值 40dp。
+约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 Top_toBottomOf 到 @id/advicePanel；parent 是父布局，@id 是另一个控件。 -->
+<Button android:id="@+id/backButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/back" android:layout_marginTop="40dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/advicePanel" />
+        <!-- 【AS4 新增】建议内容追加在原警告下方，原控件 id/字号保留。 -->
+        <!-- 【逐项】复用报告建议区域的独立布局。
+include 引用要复用的布局资源；当前值 @layout/report_advice。
+控件/菜单的唯一 ID；Java 的 R.id 引用此名字，改名需同步；当前值 @+id/advicePanel。
+宽度：match_parent 随父容器，wrap_content 随内容，0dp 在本约束布局中由两边约束决定；当前值 0dp。
+高度：match_parent 随父容器，wrap_content 随内容，具体 dp 为固定高度；当前值 wrap_content。
+与上方约束位置之间的外间距；当前值 16dp。
+约束 Start_toStartOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 End_toEndOf 到 parent；parent 是父布局，@id 是另一个控件。
+约束 Top_toBottomOf 到 @id/warningTextView；parent 是父布局，@id 是另一个控件。 -->
+<include layout="@layout/report_advice" android:id="@+id/advicePanel" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="16dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toBottomOf="@id/warningTextView" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
