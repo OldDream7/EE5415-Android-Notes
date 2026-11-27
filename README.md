@@ -4,6 +4,8 @@
 
 [查看逐行中文注释版](https://github.com/OldDream7/EE5415-Android-Notes/tree/main)
 
+**[打开无注释版代码索引](CODE_INDEX.md)**：Main / Report Java 与 XML、横屏、网络、存储和折线图入口。
+
 | 版本 | 工程 |
 |---|---|
 | AS2 | [原 AS2 流程](Assignment02_Annotated) |
