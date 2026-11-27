@@ -8,6 +8,8 @@
 
 **[考前换题指南：从 AS2 到新主题](Exam_Guide/START_HERE.md)**：按读取、校验、计算、传值、显示查步骤，附小模板与停车费练习。
 
+**[AS5 MVVM 新指南](AS5_Exam_Guide/START_HERE.md)**：[项目改名与包名](AS5_Exam_Guide/PROJECT_RENAMING.md)、[机房导入实测步骤](AS5_Exam_Guide/SCHOOL_IMPORT.md)，以及计算、存储、图表和网络的修改路线。旧 AS2 指南继续保留。
+
 | 版本 | 工程 |
 |---|---|
 | AS2 | [原 AS2 流程](Assignment02_Annotated) |
