@@ -6,6 +6,8 @@
 
 **[打开无注释版代码索引](CODE_INDEX.md)**：Main / Report Java 与 XML、横屏、网络、存储和折线图入口。
 
+**[考前换题指南：从 AS2 到新主题](Exam_Guide/START_HERE.md)**：按读取、校验、计算、传值、显示查步骤，附小模板与停车费练习。
+
 | 版本 | 工程 |
 |---|---|
 | AS2 | [原 AS2 流程](Assignment02_Annotated) |
