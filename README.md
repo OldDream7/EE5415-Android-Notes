@@ -1,5 +1,12 @@
 # EE5415：逐行中文注释复习代码
 
+## 考前复习入口
+
+- **[打开换题修改指南](https://github.com/OldDream7/EE5415-Android-Notes/blob/no-comments/Exam_Guide/START_HERE.md)**：从 AS2 出发，按读取、校验、计算、传值、显示查步骤，附小模板与练习。
+- [打开无注释源码](https://github.com/OldDream7/EE5415-Android-Notes/tree/no-comments) · [无注释版代码索引](https://github.com/OldDream7/EE5415-Android-Notes/blob/no-comments/CODE_INDEX.md)
+
+当前默认分支 main 是中文注释版；指南和无注释源码在 no-comments 分支，上面的链接可直接进入。
+
 这份代码从自己的 AS2 提交版逐步演进，重点方便基础较弱的同学在 GitHub 网页里阅读。新增内容是注释与导航，不改变业务、UI、阈值、变量名或包名。原始工程及提交包仍保留在 D:/AndroidStudioProjects/ceshi；本目录是独立复习版。
 
 ## 先选版本
