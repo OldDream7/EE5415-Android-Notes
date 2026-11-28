@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <!--【说明】横屏分左右栏，竖屏从上到下；Java 仍使用同名布局。-->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="24dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:paddingEnd="16dp">
+            <!--【说明】页面标题的文字在 strings.xml。-->
+            <TextView android:id="@+id/titleTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/main_title" android:textSize="26sp" android:textStyle="bold" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2" android:orientation="vertical">
+            <!--【说明】用电量；ID 与 MainActivity.findViewById 配对。输入键盘不能代替业务校验。-->
+            <EditText android:id="@+id/usageEditText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="48dp" android:hint="@string/usage_hint" android:inputType="numberDecimal" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tariff_label" android:layout_marginTop="12dp" />
+            <!--【说明】单选组只能选一个计费类型；业务保存稳定代号。-->
+            <RadioGroup android:id="@+id/tariffRadioGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <RadioButton android:id="@+id/residentRadioButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/resident" />
+                <RadioButton android:id="@+id/businessRadioButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/business" />
+            </RadioGroup>
+            <!--【说明】明确显示练习规则与历史记录含义。-->
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/practice_notice" android:layout_marginTop="12dp" android:textSize="14sp" />
+            <!--【说明】点击监听写在 Java；本 XML 不包含计算公式。-->
+            <Button android:id="@+id/calculateButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/calculate" android:minHeight="48dp" android:layout_marginTop="16dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--中英文资源 key 与格式参数配对；Java 统一使用 R.string。-->
+    <string name="app_name">课程成绩练习</string>
+    <string name="main_title">课程成绩练习</string>
+    <string name="report_title">课程成绩报告</string>
+    <string name="calculate">计算</string>
+    <string name="result_placeholder">结果：0.00</string>
+    <string name="info_placeholder">输入摘要</string>
+    <string name="category_placeholder">类别</string>
+    <string name="back">返回</string>
+    <string name="error_empty">请填写所有输入</string>
+    <string name="error_number">请输入有效数字</string>
+    <string name="error_range">每项成绩须为 0 至 100</string>
+    <string name="error_precision">每项输入最多两位小数</string>
+    <string name="practice_notice">仅为练习规则。历史每天保留最后一次结果，不是总计或正式档案。</string>
+    <string name="about">关于本练习</string>
+    <string name="about_message">练习：作业 20%、期中 30%、期末 50%，每项 0 至 100，最多两位小数。总评四舍五入到两位后评等级：80 起 A，70 起 B，60 起 C，50 起 D，其余 F。低于 50 显示警告。</string>
+    <string name="language">语言 / Language</string>
+    <string name="english">English</string>
+    <string name="chinese">简体中文</string>
+    <string name="copy">复制结果</string>
+    <string name="copied">已复制结果</string>
+    <string name="ok">确定</string>
+    <string name="assignment_hint">作业成绩（0 至 100）</string>
+    <string name="midterm_hint">期中成绩（0 至 100）</string>
+    <string name="final_exam_hint">期末成绩（0 至 100）</string>
+    <string name="result_value">总评：%1$.2f 分</string>
+    <string name="info_value">作业 %1$.2f · 期中 %2$.2f · 期末 %3$.2f</string>
+    <string name="category_value">等级：%1$s</string>
+    <string name="warning_message">低于 50 分，请复习薄弱部分。仅为练习分数线。</string>
+    <string name="complete_message">按练习规则达到及格线。</string>
+</resources>

@@ -2,6 +2,9 @@
 
 ## 考前复习入口
 
+**[三种换题练习总入口](PRACTICE_INDEX.md)**：停车费、[课程成绩](Grade_Practice/README.md)、[阶梯电费](Electricity_Practice/README.md)，均有中文注释版/无注释版、逐文件对照和代码/XML 索引。
+
+
 **[停车费完整练习](Parking_Practice/README.md)**：沿用 AS5 MVVM，提供逐文件修改对照、代码索引、输入记忆、SQLite、折线图和可选网络解释。
 
 **[XML 职责与修改时机](AS5_Exam_Guide/XML_GUIDE.md)**：24 个 XML 按页面、文字、菜单、主题和配置分组。
@@ -49,12 +52,12 @@
 
 ## 上传到自己的 GitHub
 
-本目录就是准备上传的仓库内容，首页是 README.md。上传时保留六个工程目录和文档的相对位置；不需要上传同级的脚本、验证目录或 ZIP。本仓库按目录提供源码与中文注释，供网页查看。
+本目录就是准备上传的仓库内容，首页是 README.md。上传时保留作业工程、独立练习工程与文档的相对位置；不需要上传同级的脚本、验证目录或 ZIP。本仓库按目录提供源码与中文注释，供网页查看。
 
 图示考试规则允许 GitHub 网页查看，禁止在考试中下载或克隆整个项目，并禁止在考试中使用 AI 生成代码。请将这份资料用于考前理解与规则允许的网页查阅。
 
 ## 考前在自己电脑运行
 
-Android Studio 打开具体工程（含 settings.gradle 的目录）；AS3 打开 BMI-MVVM/MVP/MVI 子目录。原环境为 JDK11、Gradle7.4、AGP7.3.1、SDK32、minSdk21。让 Studio 在自己电脑上生成 local.properties。所有版本使用相同 applicationId，安装时互相替换。
+Android Studio 打开具体工程（含 settings.gradle 的目录）；AS3 打开 BMI-MVVM/MVP/MVI 子目录。原环境为 JDK11、Gradle7.4、AGP7.3.1、SDK32、minSdk21。让 Studio 在自己电脑上生成 local.properties。作业 AS2–5 使用相同 applicationId，安装时互相替换；三个独立练习使用各自的新 applicationId，可并存。
 
 本次只添加注释，未重新改变业务实现。等价检查和独立编译结果见 [验证记录](ANNOTATION_VERIFICATION.md)。本目录不附带重新生成的 APK；已有提交版本仍独立保留。

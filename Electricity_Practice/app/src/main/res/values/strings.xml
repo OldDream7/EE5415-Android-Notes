@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--中英文资源 key 与格式参数配对；Java 统一使用 R.string。-->
+    <string name="app_name">Electricity Bill Practice</string>
+    <string name="main_title">Electricity Bill Practice</string>
+    <string name="report_title">Electricity Report</string>
+    <string name="calculate">Calculate</string>
+    <string name="result_placeholder">Result: 0.00</string>
+    <string name="info_placeholder">Input summary</string>
+    <string name="category_placeholder">Category</string>
+    <string name="back">Back</string>
+    <string name="error_empty">Complete all inputs</string>
+    <string name="error_number">Enter valid decimal numbers</string>
+    <string name="error_range">Usage must be 0–100000 kWh</string>
+    <string name="error_precision">Use at most two decimal places</string>
+    <string name="practice_notice">Fictional practice rules. History keeps the latest result per day, not a total or official record.</string>
+    <string name="about">About this practice</string>
+    <string name="about_message">Usage is 0 to 100000 kWh. RESIDENT: first 200 kWh at 0.50 units each, next 200 at 0.80, remainder at 1.00. BUSINESS: all usage at 1.20. These are progressive tiers, not one rate for all usage. Round only the final bill to 2 decimals with HALF_UP. No real utility rates, tax or fixed charges.</string>
+    <string name="language">Language / 语言</string>
+    <string name="english">English</string>
+    <string name="chinese">简体中文</string>
+    <string name="copy">Copy result</string>
+    <string name="copied">Result copied</string>
+    <string name="ok">OK</string>
+    <string name="usage_hint">Usage (kWh, 0–100000)</string>
+    <string name="tariff_label">Tariff type</string>
+    <string name="resident">Resident</string>
+    <string name="business">Business</string>
+    <string name="error_tariff">Select a tariff type</string>
+    <string name="result_value">Bill: %1$.2f units</string>
+    <string name="info_value">Usage %1$.2f kWh · %2$s</string>
+    <string name="zero_category">Zero usage</string>
+    <string name="charged_category">Calculated bill</string>
+</resources>

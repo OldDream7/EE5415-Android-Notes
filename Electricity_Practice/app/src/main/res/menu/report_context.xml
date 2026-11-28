@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--【布局】item，ID 为 context_copy，Java 通过该 ID 取得控件。-->
+    <item android:id="@+id/context_copy" android:title="@string/copy" />
+</menu>

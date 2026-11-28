@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">Grade trend</string>
+    <string name="history_previous">Previous month</string>
+    <string name="history_next">Next month</string>
+    <string name="history_personal_label">Latest result per day, not a total or official record</string>
+    <string name="history_loading">Loading…</string>
+    <string name="history_error">Unable to save or read records</string>
+    <string name="history_empty">No records. Calculate to save a daily result.</string>
+    <string name="history_count">%1$d daily records</string>
+    <string name="history_axes">Day / Total score</string>
+    <string name="history_back">Back</string>
+    <string name="history_row_format">\n%1$s    %2$.2f</string>
+</resources>
