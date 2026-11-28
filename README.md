@@ -15,6 +15,9 @@
 
 **[XML 职责与修改时机](AS5_Exam_Guide/XML_GUIDE.md)**：24 个 XML 按页面、文字、菜单、主题和配置分组。
 
+
+**[三种换题练习总入口](PRACTICE_INDEX.md)**：停车费、[课程成绩](Grade_Practice/README.md)、[阶梯电费](Electricity_Practice/README.md)，均有中文注释版/无注释版、逐文件对照和代码/XML 索引。
+
 | 版本 | 工程 |
 |---|---|
 | AS2 | [原 AS2 流程](Assignment02_Annotated) |

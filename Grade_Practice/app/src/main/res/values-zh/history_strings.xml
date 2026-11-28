@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="history_title">成绩趋势</string>
+    <string name="history_previous">上个月</string>
+    <string name="history_next">下个月</string>
+    <string name="history_personal_label">每日最后一次结果，非汇总或正式档案</string>
+    <string name="history_loading">正在读取…</string>
+    <string name="history_error">无法保存或读取记录，请重试</string>
+    <string name="history_empty">本月无记录，成功计算后自动保存</string>
+    <string name="history_count">共 %1$d 天的记录</string>
+    <string name="history_axes">日期 / 总评（分）</string>
+    <string name="history_back">返回</string>
+    <string name="history_row_format">\n%1$s    %2$.2f 分</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        
+        <TextView android:id="@+id/titleTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/main_title" android:textSize="26sp" android:textStyle="bold" />
+        
+        <EditText android:id="@+id/usageEditText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="48dp" android:hint="@string/usage_hint" android:inputType="numberDecimal" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/tariff_label" android:layout_marginTop="12dp" />
+        
+        <RadioGroup android:id="@+id/tariffRadioGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/residentRadioButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/resident" />
+            <RadioButton android:id="@+id/businessRadioButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/business" />
+        </RadioGroup>
+        
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/practice_notice" android:layout_marginTop="12dp" android:textSize="14sp" />
+        
+        <Button android:id="@+id/calculateButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/calculate" android:minHeight="48dp" android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>
